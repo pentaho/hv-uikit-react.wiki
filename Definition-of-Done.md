@@ -2,6 +2,8 @@ _(markdown ready to be copied-pasted into issue's description)_
 
 ```markdown
 - [ ] Code fulfils all the Acceptance Criteria
+  - [ ] DS pattern is fully implemented
+  - [ ] Accessibility level AA & section 508 is accomplishable if properly used
 
 - [ ] Tests
   - [ ] (jest) Unit tests cover all the new functionality
