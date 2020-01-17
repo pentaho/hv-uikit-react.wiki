@@ -8,11 +8,10 @@ _(markdown ready to be copied-pasted into issue's description)_
   - [ ] All text is localizable
 
 - [ ] Tests
-  - [ ] (jest) Unit tests cover all the new functionality
-    - [ ] Package (core, lab, etc.) overall coverage doesn't fall
-  - [ ] (jest) Accessibility tests cover all possible component states
-  - [ ] (robot) Automated tests cover all the Acceptance Criteria
-  - [ ] (robot) Accessibility tests covers all keyboard navigation
+  - [ ] (jest) Unit tests cover the new functionality
+  - [ ] (jest) Accessibility tests cover all component states
+  - [ ] (robot) Automated test cases cover the Acceptance Criteria
+  - [ ] (robot) Accessibility tests cover all keyboard navigation
   - [ ] (robot) Accessibility AA & section 508 smoke tests
 
 - [ ] Documentation
@@ -29,13 +28,13 @@ _(markdown ready to be copied-pasted into issue's description)_
 
 - [ ] Went through UX review and all issues are either fixed or opened a bug
 
-- [ ] Pull Request is approved by at least one colleague and there are no pending change requests
+- [ ] Pull Request is merged
+  - [ ] Pull Request is approved by at least one colleague and there are no pending change requests
+  - [ ] Last Pull Request CI build is successful
 
-- [ ] CI build has no failing tests
-  - [ ] Passes linting checks
-  - [ ] (jest) Passes unit tests and accessibility tests
-  - [ ] (robot) Passes automated browser tests -- _Currently not triggered on PRs_
-  - [ ] (robot) Passes automated accessibility smoke tests (AA & section 508) -- _Currently not triggered on PRs_
+- [ ] Nightly (or manually triggered) CI build of the target branch is successful
+  - [ ] (robot) Passes automated browser tests _(Currently not triggered on PRs targeting alpha)_
+  - [ ] (robot) Passes automated accessibility smoke tests (AA & section 508) _(Currently not triggered on PRs targeting alpha)_
 
 - [ ] Signed-off by the PO
 ```
