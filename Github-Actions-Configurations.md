@@ -23,7 +23,21 @@ Github action runner was added as service using the following tutorial https://h
 * git
 * docker and added docker user with the required permissions
 * nodejs version 12 
-* python
-* robot framework
+* python ( `Python 3.8.3` )
+* robot framework ( `pip install` )
+    > | Package                       | Version |
+    > | ------------------------------|--------|
+    > | pip                           |20.1.1  |
+    > | PyYAML                        |5.3.1  |
+    > | robotframework                |3.2.1  |
+    > | robotframework-pabot          |1.7.0  |
+    > | robotframework-seleniumlibrary|4.4.0  |
+    > | robotremoteserver             |1.1  |
+    > | selenium                      |3.141.0  |
+    > | setuptools                    |41.2.0 |
+    > | urllib3                       |1.25.9 |
+
+* Internet Explorer 11 configuration   
+     https://github.com/SeleniumHQ/selenium/wiki/InternetExplorerDriver#required-configuration
 
 Github action runner was added to run at machine startup following ... 
