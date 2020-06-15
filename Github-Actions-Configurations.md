@@ -20,6 +20,7 @@ The following software was installed in each machine:
 Github action runner was added as service using the following tutorial https://help.github.com/en/actions/hosting-your-own-runners/configuring-the-self-hosted-runner-application-as-a-service
 
 ## Windows Runner
+### Install and configure the software needed to build/test
 * git
 * docker and added docker user with the required permissions
 * nodejs version 12 
@@ -40,4 +41,42 @@ Github action runner was added as service using the following tutorial https://h
 * Internet Explorer 11 configuration   
      https://github.com/SeleniumHQ/selenium/wiki/InternetExplorerDriver#required-configuration
 
-Github action runner was added to run at machine startup following ... 
+### Install and configure the GitHub Actions Runner
+* Start the Windows PowerShell and follow https://github.com/organizations/lumada-design/settings/actions/add-new-runner **but**:
+  * Do not choose to run the runner as service.
+  * Do not start the runner.
+
+### Automatically sign-in the "uikit" user at startup
+* Press the `Win + R` keys to open the Run dialog box, type `control userpasswords2` into Run, and click OK to open advanced User Accounts.
+* Make sure "Users must enter a user name and password to use this computer" box is checked.
+* Select the "uikit" user.
+* Uncheck the "Users must enter a user name and password to use this computer box" and click OK.
+* Make sure the User name is "uikit", enter the password of the "uikit" account, confirm it and click OK.
+
+### Setup the GitHub Actions Runner to start at logon
+* Open the Task Scheduler:
+  * Press the `Win + R` keys to open the Run dialog box, type `taskschd.msc` into Run, and click OK.
+* Select Action -> Create a Basic Task.
+* Name the task "GitHub Actions Runner" and click Next.
+* For "When do you want the task to start?" select "When I log on" and click Next.
+* For "What action do you want the task to perform?" select "Start a program" and click Next.
+* For "Program/script" enter "C:\actions-runner\run.cmd" (or browse to where the GitHub Actions Runner is installed and select the `run.cmd` file) and click Next.
+* Confirm the task settings and click Finish.
+
+### Machine optimizations
+
+#### Disable unneeded tasks
+* Open the Task Scheduler
+  * Press the `Win + R` keys to open the Run dialog box, type `taskschd.msc` into Run, and click OK.
+* Select the local "Task Scheduler Library"
+* Select all unneeded tasks (like Microsoft OneDrive and Google Update), right click and select Disable.
+
+#### Disable unneeded startup apps
+* Open the Task Manager's Startup tab
+  * Press the `Win + R` keys to open the Run dialog box, type `Taskmgr.exe /7 /startup` into Run, and click OK.
+* Select each unneeded app (like Microsoft OneDrive), right click and select Disable.
+
+#### Empty the "Recycle Bin"
+
+### Run the GitHub Actions Runner
+* Restart the machine and wait... it should come up as Idle in the GitHub's registered self-hosted runners list.
