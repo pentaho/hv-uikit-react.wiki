@@ -31,8 +31,8 @@ Github action runner was added as service using the following tutorial https://h
     > | pip                           |20.1.1  |
     > | PyYAML                        |5.3.1  |
     > | robotframework                |3.2.1  |
-    > | robotframework-pabot          |1.7.0  |
-    > | robotframework-seleniumlibrary|4.4.0  |
+    > | robotframework-pabot          |1.8.0  |
+    > | robotframework-seleniumlibrary|4.3.0  |
     > | robotremoteserver             |1.1  |
     > | selenium                      |3.141.0  |
     > | setuptools                    |41.2.0 |
