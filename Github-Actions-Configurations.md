@@ -52,16 +52,22 @@ Github action runner was added as service using the following tutorial https://h
 * Select the "uikit" user.
 * Uncheck the "Users must enter a user name and password to use this computer box" and click OK.
 * Make sure the User name is "uikit", enter the password of the "uikit" account, confirm it and click OK.
+<img width="472" src="https://user-images.githubusercontent.com/209365/84682534-ac759e80-af2d-11ea-87f3-001c0702988d.png">
+
 
 ### Setup the GitHub Actions Runner to start at logon
 * Open the Task Scheduler:
   * Press the `Win + R` keys to open the Run dialog box, type `taskschd.msc` into Run, and click OK.
 * Select Action -> Create a Basic Task.
+<img width="317" src="https://user-images.githubusercontent.com/209365/84682570-be574180-af2d-11ea-86ca-2792640777ca.png">
+
 * Name the task "GitHub Actions Runner" and click Next.
 * For "When do you want the task to start?" select "When I log on" and click Next.
 * For "What action do you want the task to perform?" select "Start a program" and click Next.
 * For "Program/script" enter "C:\actions-runner\run.cmd" (or browse to where the GitHub Actions Runner is installed and select the `run.cmd` file) and click Next.
 * Confirm the task settings and click Finish.
+<img width="703" src="https://user-images.githubusercontent.com/209365/84682628-d202a800-af2d-11ea-837c-6f20636ed416.png">
+
 
 ### Machine optimizations
 
@@ -70,11 +76,15 @@ Github action runner was added as service using the following tutorial https://h
   * Press the `Win + R` keys to open the Run dialog box, type `taskschd.msc` into Run, and click OK.
 * Select the local "Task Scheduler Library"
 * Select all unneeded tasks (like Microsoft OneDrive and Google Update), right click and select Disable.
+<img width="692" src="https://user-images.githubusercontent.com/209365/84682670-e2b31e00-af2d-11ea-85f3-7fc4a5c0161e.png">
+
 
 #### Disable unneeded startup apps
 * Open the Task Manager's Startup tab
   * Press the `Win + R` keys to open the Run dialog box, type `Taskmgr.exe /7 /startup` into Run, and click OK.
 * Select each unneeded app (like Microsoft OneDrive), right click and select Disable.
+<img width="745" src="https://user-images.githubusercontent.com/209365/84682455-9071fd00-af2d-11ea-90fa-f14606a55ae3.png">
+
 
 #### Empty the "Recycle Bin"
 
