@@ -19,6 +19,8 @@ The following software was installed in each machine:
 
 Github action runner was added as service using the following tutorial https://help.github.com/en/actions/hosting-your-own-runners/configuring-the-self-hosted-runner-application-as-a-service
 
+docker images (https://github.com/ppodgorsek/docker-robot-framework/blob/master/README.md)
+
 ## Windows Runner
 ### Install and configure the software needed to build/test
 * git
