@@ -23,8 +23,18 @@ docker images (https://github.com/ppodgorsek/docker-robot-framework/blob/master/
 
 ## Windows Runner
 ### Install and configure the software needed to build/test
-* git
-* docker and added docker user with the required permissions
+* git >= 2.18 (https://git-scm.com/download/win)
+  * Open the Windows Powershell.
+  * `Invoke-WebRequest -Uri https://github.com/git-for-windows/git/releases/download/v2.27.0.windows.1/Git-2.27.0-32-bit.exe -OutFile git-installer.exe`
+  * `start git-installer.exe`
+  * Follow the installation wizard.
+  * `rm git-installer.exe`
+* Docker Desktop for Windows (https://hub.docker.com/editions/community/docker-ce-desktop-windows/)
+  * Open the Windows Powershell.
+  * `Invoke-WebRequest -Uri https://download.docker.com/win/stable/Docker%20Desktop%20Installer.exe -OutFile docker-installer.exe`
+  * `start docker-installer.exe`
+  * Follow the installation wizard.
+  * `rm docker-installer.exe`
 * nodejs version 12 
 * python ( `Python 3.8.3` )
 * robot framework ( `pip install` )
