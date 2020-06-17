@@ -80,7 +80,7 @@ docker images (https://github.com/ppodgorsek/docker-robot-framework/blob/master/
 * Name the task "GitHub Actions Runner" and click Next.
 * For "When do you want the task to start?" select "When I log on" and click Next.
 * For "What action do you want the task to perform?" select "Start a program" and click Next.
-* For "Program/script" enter "C:\actions-runner\run.cmd" (or browse to where the GitHub Actions Runner is installed and select the `run.cmd` file) and click Next.
+* For "Program/script" enter `C:\actions-runner\run.cmd` (or browse to where the GitHub Actions Runner is installed and select the `run.cmd` file) and click Next.
 * Confirm the task settings and click Finish.
 <img width="703" src="https://user-images.githubusercontent.com/209365/84682628-d202a800-af2d-11ea-837c-6f20636ed416.png">
 
@@ -91,8 +91,8 @@ docker images (https://github.com/ppodgorsek/docker-robot-framework/blob/master/
 * Name the task "Storybook HTTP server" and click Next.
 * For "When do you want the task to start?" select "When I log on" and click Next.
 * For "What action do you want the task to perform?" select "Start a program" and click Next.
-* For "Program/script" enter "C:\Program Files\Python38\python.exe" (or browse to where the Python 3 is installed and select the `python.exe` file).
-* For "Add arguments" enter "-m http.server 9002 --directory C:\actions-runner\_work\hv-uikit-react\hv-uikit-react\dist\".
+* For "Program/script" enter `"C:\Program Files\Python38\python.exe"` (or browse to where the Python 3 is installed and select the `python.exe` file).
+* For "Add arguments" enter `-m http.server 9002 --directory C:\actions-runner\_work\hv-uikit-react\hv-uikit-react\dist\`.
 * Click Next.
 * Confirm the task settings and click Finish.
 
