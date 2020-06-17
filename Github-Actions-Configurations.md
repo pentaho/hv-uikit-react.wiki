@@ -54,9 +54,13 @@ docker images (https://github.com/ppodgorsek/docker-robot-framework/blob/master/
      https://github.com/SeleniumHQ/selenium/wiki/InternetExplorerDriver#required-configuration
 
 ### Install and configure the GitHub Actions Runner
-* Start the Windows PowerShell and follow https://github.com/organizations/lumada-design/settings/actions/add-new-runner **but**:
+* Open the Windows PowerShell and follow https://github.com/organizations/lumada-design/settings/actions/add-new-runner **but**:
   * Do not choose to run the runner as service.
   * Do not start the runner.
+
+### Change the local execution policy to allow the GitHub Actions Runner to run shell scripts
+* Open the Windows PowerShell as an Administrator.
+* `Set-ExecutionPolicy -ExecutionPolicy Unrestricted -Scope LocalMachine  -ErrorAction Continue`
 
 ### Automatically sign-in the "uikit" user at startup
 * Press the `Win + R` keys to open the Run dialog box, type `control userpasswords2` into Run, and click OK to open advanced User Accounts.
