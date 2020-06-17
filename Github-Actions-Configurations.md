@@ -29,12 +29,6 @@ docker images (https://github.com/ppodgorsek/docker-robot-framework/blob/master/
   * `start git-installer.exe`
   * Follow the installation wizard.
   * `rm git-installer.exe`
-* Docker Desktop for Windows (https://hub.docker.com/editions/community/docker-ce-desktop-windows/)
-  * Open the Windows Powershell.
-  * `Invoke-WebRequest -Uri https://download.docker.com/win/stable/Docker%20Desktop%20Installer.exe -OutFile docker-installer.exe`
-  * `start docker-installer.exe`
-  * Follow the installation wizard.
-  * `rm docker-installer.exe`
 * nodejs version 12 
 * python ( `Python 3.8.3` )
 * robot framework ( `pip install` )
