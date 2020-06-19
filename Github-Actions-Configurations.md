@@ -44,8 +44,14 @@ docker images (https://github.com/ppodgorsek/docker-robot-framework/blob/master/
     > | setuptools                    |41.2.0 |
     > | urllib3                       |1.25.9 |
 
-* Internet Explorer 11 configuration   
-     https://github.com/SeleniumHQ/selenium/wiki/InternetExplorerDriver#required-configuration
+#### Internet Explorer 11 configuration   
+follow the instructions on  https://github.com/SeleniumHQ/selenium/wiki/InternetExplorerDriver#required-configuration
+and:
+  - Go to Tools\menu\Security tab "Enable Protected Mode" MUST BE OFF and for all zones
+  - check if registry is correct FEATURE_BFCACHE as the windows binary version
+  - use iewebdriver version 3.141.59.0
+
+
 
 ### Install and configure the GitHub Actions Runner
 * Open the Windows PowerShell and follow https://github.com/organizations/lumada-design/settings/actions/add-new-runner **but**:
