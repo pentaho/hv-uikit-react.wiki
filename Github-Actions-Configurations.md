@@ -16,6 +16,8 @@ The following software was installed in each machine:
 * git (`sudo yum install git`)
 * docker and added docker user with the required permissions (https://docs.docker.com/engine/install/centos/ and https://docs.docker.com/engine/install/linux-postinstall/)
 * nodejs version 12 (https://linuxize.com/post/how-to-install-node-js-on-centos-7/)
+* wget (`sudo yum install wget`)
+* unzip (`sudo yum install unzip`)
 
 Github action runner was added as service using the following tutorial https://help.github.com/en/actions/hosting-your-own-runners/configuring-the-self-hosted-runner-application-as-a-service
 
